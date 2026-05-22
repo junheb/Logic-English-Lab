@@ -145,3 +145,5 @@ graph LR
 
 ### 3. 超市提篮法 (归纳思维)
 > **Prompt:** An isometric illustration showing three specific items (a wooden wheel, a steam engine, and a modern car) flying up and transforming into a single, glowing conceptual shopping basket labeled 'INNOVATIONS'. Represents the mental process of abstraction and generalization. Clean, corporate vector style, white background.
+### 4. GPS 锚定法：精准定性 (The GPS Anchoring Method)
+> **Prompt:** A high-end, conceptual 3D render representing the "GPS Anchoring Method" in language education. A sophisticated, matte gold GPS pin is elegantly piercing through a translucent, layered glass map. The map is hazy and labeled "TOPIC" in a subtle font, but where the pin is anchored, the image becomes crystal clear, revealing the text "MAIN IDEA" in a refined serif font. Style: Quiet Luxury, minimalist and intellectual. Background of dark brushed stone, soft warm spotlight, premium materials like gold and frosted glass, 8k resolution, cinematic atmosphere.
